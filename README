@@ -1,1 +1,13 @@
+This project reproduces and extends the multivariate fMRI decoding analysis from:
 
+  Haxby et al. (2001) — Distributed and overlapping representations of faces and objects in ventral temporal cortex.
+
+Using Python-based neuroimaging tools, we: 
+1. Load and preprocess fMRI data
+2. Perform ROI-based decoding
+3. Train Support Vector Machine (SVM) classifiers
+4. Evaluate performance using cross-validation
+5. Compare decoding accuracy against chance
+6. Inspect and visualize model weights.
+
+The analysis uses the Haxby dataset available through nilearn.
